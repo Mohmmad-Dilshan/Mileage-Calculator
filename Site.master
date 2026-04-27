@@ -1,0 +1,36 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="MileageCalculator.Site" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head id="Head1" runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> - Vehicle Mileage Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        /* Add all the CSS styles from the previous HTML implementation here */
+        /* This would include all the styling for forms, buttons, cards, etc. */
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="container">
+            <div class="header">
+                <h1 class="app-title"><i class="fas fa-gas-pump"></i> Vehicle Mileage Calculator</h1>
+                <p class="app-description">Track your vehicle mileage and save money on fuel</p>
+            </div>
+            
+            <div class="content">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+            
+            <div class="footer">
+                <p>&copy; <%: DateTime.Now.Year %> Vehicle Mileage Calculator. All rights reserved.</p>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
